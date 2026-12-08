@@ -1,0 +1,7 @@
+.godot/
+build/
+*.apk
+*.keystore
+*.jks
+bootstrap.sh
+bootstrap-damaged-backup.sh
